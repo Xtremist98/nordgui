@@ -1,0 +1,21 @@
+// Passwordless elevation for the nordvpn-gui OpenVPN helper.
+// Allows any local, active (logged-in) user to run ONLY this specific helper
+// as root via pkexec, with no authentication prompt. The helper itself only
+// ever launches OpenVPN with the user's own config + credentials, so this is
+// safe for a single-user desktop. On multi-user systems, restrict the
+// `subject.user` check as needed.
+polkit.addRule(function(action, subject) {
+    if (action.id != "org.freedesktop.policykit.exec")
+        return;
+
+    var proc =
+        action.lookup("program") ||
+        action.lookup("path") ||
+        action.lookup("polkit.exec.path") ||
+        action.lookup("org.freedesktop.policykit.exec.path");
+
+    if (proc == "/usr/local/bin/nordvpn-gui-helper" &&
+        subject.local && subject.active) {
+        return polkit.Result.YES;
+    }
+});

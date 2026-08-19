@@ -1,0 +1,12 @@
+# Build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated tarball (built from this tree, not source-controlled)
+nordgui-1.1.0.tar.gz
+
+# Editor / OS noise
+.DS_Store
+*~

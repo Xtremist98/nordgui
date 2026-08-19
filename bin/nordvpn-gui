@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Launcher for NordGUI. Kept tiny so it survives updates; the real app lives in
+# /usr/local/share/nordvpn-gui/nordvpn_gui.py (installed by install.sh / PKGBUILD).
+exec python3 /usr/local/share/nordvpn-gui/nordvpn_gui.py "$@"

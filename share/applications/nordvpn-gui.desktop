@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=NordVPN GUI
+GenericName=NordVPN OpenVPN client
+Comment=Theme-aware NordVPN GTK4 front-end (OpenVPN + system tray)
+TryExec=/usr/local/bin/nordvpn-gui
+Exec=/usr/local/bin/nordvpn-gui
+Icon=nordvpn-on-symbolic
+Categories=Network;VPN;GTK;
+Keywords=vpn;nordvpn;openvpn;privacy;
+Terminal=false
+StartupNotify=true
