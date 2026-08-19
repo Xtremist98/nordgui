@@ -15,7 +15,7 @@ depends=('python' 'gtk4' 'libadwaita' 'gtk4-layer-shell' 'openvpn'
 optdepends=(
   'papirus-icon-theme: tray icon theme'
 )
-backup=('usr/share/polkit-1/rules.d/50-nordvpn-gui.rules')
+backup=('usr/local/share/polkit-1/rules.d/50-nordvpn-gui.rules')
 source=("$pkgname-$pkgver.tar.gz")
 sha256sums=('SKIP')
 
