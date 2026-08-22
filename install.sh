@@ -22,14 +22,14 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 
 install -d "$SHARE" "$SHARE/icons" "$BIN" \
     "$PREFIX/share/applications" \
-    "$PREFIX/share/polkit-1/rules.d"
+    "/etc/polkit-1/rules.d"
 
 install -m755 "$HERE/share/nordvpn-gui/nordvpn_gui.py" "$SHARE/nordvpn_gui.py"
 install -m755 "$HERE/bin/nordvpn-gui" "$BIN/nordvpn-gui"
 install -m755 "$HERE/share/nordvpn-gui/helper.sh" "$PREFIX/bin/nordvpn-gui-helper"
 install -m644 "$HERE/share/nordvpn-gui/icons/"* "$SHARE/icons/"
 install -m644 "$HERE/share/applications/nordvpn-gui.desktop" "$PREFIX/share/applications/"
-install -m644 "$HERE/share/polkit-1/rules.d/50-nordvpn-gui.rules" "$PREFIX/share/polkit-1/rules.d/"
+install -m644 "$HERE/share/polkit-1/rules.d/50-nordvpn-gui.rules" "/etc/polkit-1/rules.d/"
 
 # Ensure the helper is owned by root (pkexec requires this).
 chown root:root "$PREFIX/bin/nordvpn-gui-helper" 2>/dev/null || true
@@ -40,7 +40,7 @@ echo "NordGUI installed to $PREFIX"
 echo "  app:        $SHARE/nordvpn_gui.py"
 echo "  launcher:   $BIN/nordvpn-gui"
 echo "  helper:     $PREFIX/bin/nordvpn-gui-helper (root)"
-echo "  polkit:     $PREFIX/share/polkit-1/rules.d/50-nordvpn-gui.rules"
+echo "  polkit:     /etc/polkit-1/rules.d/50-nordvpn-gui.rules"
 echo
 echo "Launch 'nordvpn-gui' from your menu, or run it from a terminal."
 echo "First run will import any existing ~/nordvpn/*.ovpn + ~/.nordvpn-creds"
