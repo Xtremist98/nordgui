@@ -1547,7 +1547,7 @@ class NordVPN(Adw.Application):
     def _on_about(self, btn):
         d = Adw.AboutWindow(transient_for=self.window)
         d.set_application_name("NordVPN GUI")
-        d.set_version("1.1.2")
+        d.set_version("1.2")
         d.set_developer_name("linuxer")
         d.set_comments("OpenVPN front-end for NordVPN manual configs")
         d.set_application_icon("nordvpn-on-symbolic")

@@ -3,8 +3,8 @@
 # Single-user friendly: passwordless connect/disconnect via a polkit rule.
 
 pkgname=nordgui
-pkgver=1.1.2
-pkgrel=2
+pkgver=1.2
+pkgrel=1
 pkgdesc="Theme-aware NordVPN GTK4 front-end (OpenVPN + system tray)"
 arch=('any')
 url="https://github.com/Xtremist98/nordgui"
