@@ -4,7 +4,7 @@
 
 pkgname=nordgui
 pkgver=1.1.2
-pkgrel=1
+pkgrel=2
 pkgdesc="Theme-aware NordVPN GTK4 front-end (OpenVPN + system tray)"
 arch=('any')
 url="https://github.com/Xtremist98/nordgui"
